@@ -1,0 +1,1 @@
+# VOIS_AICTE_Oct2025_MajorProjectThoufiq_Shiak-main1
